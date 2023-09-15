@@ -1,6 +1,6 @@
 # Code review 1e jaars Front end design
 
-## Gokverslaafd:
+## Squad F Gokverslaafd:
 
 Het groepje ervaart het project als chaotisch. Het is veel nieuwe stof en het is nog moeilijk om met github samen te werken.Er is een taakverdeling gemaakt maar . comments moeten nog toegevoegd worden. Er is nog een overbodige div in het einde van de code. H3 in h2 veranderen, voor semantische waarden. In analyseren kunnen jullie nog een moodboard en het teamcanvas neergooien. Alles wat is geschetst kan in ontwerpen. Probeer de afbeeldingen lichter te maken, en met een projectboard te werken. Vooral het projectboard kan helpen met overzicht. 
 
@@ -19,7 +19,7 @@ Vet leuk dat je al een animatie hebt toegevoegd. Je hebt een goed design . Probe
 ### Tristan:
 Lekker bezig! Je kaartje ziet er goed uit. Je maakt al goed gebruik van sections en articles, en je hebt je images een alt gegeven. Probeer de namen van de classes specifieker te maken voor je eigen overzicht. Ik zou het uit de nav halen en er een list van maken, aangezien het over je skills gaat. Een nav gebruik je vaak voor links naar andere pagina’s. Bonustip: Maak voor je visite kaartje een h1 voor je naam, dit is het belangrijkste element op de pagina. De “over mij” kan je dan in een h2 zetten.
 
-## Pixel crafters:
+## Squad F Pixel crafters:
 
 Iedereen was ziek deze week waardoor ze bang zijn achter te gaan lopen. Er is nog geen concrete planning. Er zijn drie onderdelen en iedereen heeft 1 onderdeel. Iedereen heeft een eigen branch. Aan het einde van het project worden de branches gemerged. 
 Probeer een header en een navtag te gebruiken voor de bovenkant van de website. Minder divs gebruiken. H1 mag maar 1x gebruikt worden. Probeer een header boven een p te zetten. Gebruik specifiekere class names. 
